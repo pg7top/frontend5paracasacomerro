@@ -1,0 +1,25 @@
+/* Define fonte padrão da aplicação */
+* {
+    font-family: Arial, sans-serif;
+    font-size: 14pt;
+    box-sizing: border-box;
+}
+
+/* Estilização global da página */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+
+    background-image: url("./assets/fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    backdrop-filter: blur(3px);
+    color: #222;
+}
